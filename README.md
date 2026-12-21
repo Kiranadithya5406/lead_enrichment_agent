@@ -69,4 +69,3 @@ tests/            fixtures/  test_pipeline.py  test_browser.py
 - Sites with aggressive bot protection (Cloudflare challenge, etc.) are reported as `failed`/`partial`, not bypassed.
 - Team pages rendered only after interaction (carousels, "load more") may yield partial leadership data.
 - Prices in `cost.py` are estimates; verify against your provider.
-
